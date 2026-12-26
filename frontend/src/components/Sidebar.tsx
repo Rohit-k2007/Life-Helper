@@ -72,7 +72,7 @@ export function Sidebar({
         </label>
 
         <label className="block">
-          <span class="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-500">
+          <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-slate-500">
             Chat mode
           </span>
           <select
@@ -122,7 +122,7 @@ export function Sidebar({
               event.preventDefault();
               setDragging(true);
             }}
-            onDragOver={(event) => event.preventEvent?.()}
+            onDragOver={(event) => event.preventDefault()}
             onDragLeave={() => setDragging(false)}
             onDrop={(event) => {
               event.preventDefault();
